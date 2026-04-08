@@ -15717,7 +15717,7 @@ __metadata:
     launchdarkly-react-client-sdk: ^2.29.2
     linkify-react: ^4.1.1
     linkifyjs: ^4.1.1
-    lodash: ^4.17.21
+    lodash: ^4.18.1
     long: ^5.2.0
     msw: ^0.48.0
     nightwatch-ui: "workspace:libs/nightwatch-ui"
@@ -30590,7 +30590,7 @@ __metadata:
     jest: ^28.1.1
     jszip: ^3.10.1
     jwt-decode: ^3.1.2
-    lodash: ^4.17.21
+    lodash: ^4.18.1
     long: ^5.2.0
     md5: ^2.3.0
     minisearch: ^6.0.1
@@ -31585,7 +31585,7 @@ __metadata:
     jspdf: ^2.5.1
     jszip: ^3.10.1
     launchdarkly-react-client-sdk: ^2.29.2
-    lodash: ^4.17.21
+    lodash: ^4.18.1
     long: ^5.2.0
     lottie-react: ^2.3.1
     nightwatch-ui: "workspace:libs/nightwatch-ui"

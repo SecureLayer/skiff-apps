@@ -55,7 +55,7 @@
     "launchdarkly-react-client-sdk": "^2.29.2",
     "linkify-react": "^4.1.1",
     "linkifyjs": "^4.1.1",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "nightwatch-ui": "workspace:libs/nightwatch-ui",
     "notistack": "^2.0.5",
     "pluralize": "^8.0.0",
